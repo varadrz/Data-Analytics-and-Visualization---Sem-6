@@ -47,7 +47,7 @@ The guide covers key concepts with detailed explanations and **5-mark exam-ready
 
 ---
 
-> [!TIP]
+> **TIP** - 
 > Each topic includes a **"5-Mark Answer"** section designed specifically for university exams, highlighting key points and definitions.
 
 Created with ❤️ for Semester 6 students.
